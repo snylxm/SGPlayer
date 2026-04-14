@@ -589,35 +589,37 @@
         self->_metalView &&
         self->_metalView.superview != self->_view) {
         YSVLCPLFViewInsertSubview(self->_view, self->_metalView, 0);
-        NSLayoutConstraint *c1 = [NSLayoutConstraint constraintWithItem:self->_metalView
-                                                              attribute:NSLayoutAttributeTop
-                                                              relatedBy:NSLayoutRelationEqual
-                                                                 toItem:self->_view
-                                                              attribute:NSLayoutAttributeTop
-                                                             multiplier:1.0
-                                                               constant:0.0];
-        NSLayoutConstraint *c2 = [NSLayoutConstraint constraintWithItem:self->_metalView
-                                                              attribute:NSLayoutAttributeLeft
-                                                              relatedBy:NSLayoutRelationEqual
-                                                                 toItem:self->_view
-                                                              attribute:NSLayoutAttributeLeft
-                                                             multiplier:1.0
-                                                               constant:0.0];
-        NSLayoutConstraint *c3 = [NSLayoutConstraint constraintWithItem:self->_metalView
-                                                              attribute:NSLayoutAttributeBottom
-                                                              relatedBy:NSLayoutRelationEqual
-                                                                 toItem:self->_view
-                                                              attribute:NSLayoutAttributeBottom
-                                                             multiplier:1.0
-                                                               constant:0.0];
-        NSLayoutConstraint *c4 = [NSLayoutConstraint constraintWithItem:self->_metalView
-                                                              attribute:NSLayoutAttributeRight
-                                                              relatedBy:NSLayoutRelationEqual
-                                                                 toItem:self->_view
-                                                              attribute:NSLayoutAttributeRight
-                                                             multiplier:1.0
-                                                               constant:0.0];
-        [self->_view addConstraints:@[c1, c2, c3, c4]];
+        self->_metalView.frame = self->_view.frame;
+        self->_metalView.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
+//        NSLayoutConstraint *c1 = [NSLayoutConstraint constraintWithItem:self->_metalView
+//                                                              attribute:NSLayoutAttributeTop
+//                                                              relatedBy:NSLayoutRelationEqual
+//                                                                 toItem:self->_view
+//                                                              attribute:NSLayoutAttributeTop
+//                                                             multiplier:1.0
+//                                                               constant:0.0];
+//        NSLayoutConstraint *c2 = [NSLayoutConstraint constraintWithItem:self->_metalView
+//                                                              attribute:NSLayoutAttributeLeft
+//                                                              relatedBy:NSLayoutRelationEqual
+//                                                                 toItem:self->_view
+//                                                              attribute:NSLayoutAttributeLeft
+//                                                             multiplier:1.0
+//                                                               constant:0.0];
+//        NSLayoutConstraint *c3 = [NSLayoutConstraint constraintWithItem:self->_metalView
+//                                                              attribute:NSLayoutAttributeBottom
+//                                                              relatedBy:NSLayoutRelationEqual
+//                                                                 toItem:self->_view
+//                                                              attribute:NSLayoutAttributeBottom
+//                                                             multiplier:1.0
+//                                                               constant:0.0];
+//        NSLayoutConstraint *c4 = [NSLayoutConstraint constraintWithItem:self->_metalView
+//                                                              attribute:NSLayoutAttributeRight
+//                                                              relatedBy:NSLayoutRelationEqual
+//                                                                 toItem:self->_view
+//                                                              attribute:NSLayoutAttributeRight
+//                                                             multiplier:1.0
+//                                                               constant:0.0];
+//        [self->_view addConstraints:@[c1, c2, c3, c4]];
     } else {
         [self->_metalView removeFromSuperview];
     }
