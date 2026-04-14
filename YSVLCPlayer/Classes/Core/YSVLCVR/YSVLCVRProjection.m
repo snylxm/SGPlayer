@@ -62,6 +62,14 @@
 #endif
 }
 
+- (void)resetVRSensor
+{
+#if YSVLCPLATFORM_TARGET_OS_IPHONE
+    [self stop];
+    [self start];
+#endif
+}
+
 - (BOOL)ready
 {
 #if YSVLCPLATFORM_TARGET_OS_IPHONE

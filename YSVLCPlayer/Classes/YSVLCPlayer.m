@@ -697,4 +697,9 @@ NSNotificationName const YSVLCPlayerDidChangeInfosNotification = @"YSVLCPlayerDi
 }
 #endif
 
+- (void)resetVRSensor
+{
+    [self->_videoRenderer resetVRSensor];
+}
+
 @end

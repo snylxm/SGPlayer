@@ -236,6 +236,16 @@
  */
 - (YSVLCVideoRenderer *)videoRenderer;
 
+/*!
+ @method reset
+ @abstract
+    Reset the motion sensor state for VR mode.
+ 
+ @discussion
+    Main thread only.
+ */
+- (void)resetVRSensor;
+
 @end
 
 #pragma mark - Notification

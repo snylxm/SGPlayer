@@ -17,6 +17,7 @@
 - (BOOL)ready;
 - (BOOL)matrixWithAspect:(Float64)aspect matrix1:(GLKMatrix4 *)matrix1;
 - (BOOL)matrixWithAspect:(Float64)aspect matrix1:(GLKMatrix4 *)matrix1 matrix2:(GLKMatrix4 *)matrix2;
+- (void)resetVRSensor;
 
 @end
 

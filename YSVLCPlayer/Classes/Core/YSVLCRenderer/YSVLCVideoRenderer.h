@@ -111,4 +111,14 @@ typedef NS_ENUM(NSUInteger, YSVLCScalingMode) {
  */
 - (YSVLCPLFImage *)currentImage;
 
+/*!
+ @method reset
+ @abstract
+    Reset the motion sensor state for VR mode.
+ 
+ @discussion
+    Main thread only.
+ */
+- (void)resetVRSensor;
+
 @end

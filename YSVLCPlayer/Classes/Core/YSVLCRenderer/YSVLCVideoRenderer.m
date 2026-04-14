@@ -634,4 +634,11 @@
     }
 }
 
+- (void)resetVRSensor
+{
+    if (self->_displayMode == YSVLCDisplayModeVR || self->_displayMode == YSVLCDisplayModeVRBox) {
+        [self->_matrixMaker resetVRSensor];
+    }
+}
+
 @end
