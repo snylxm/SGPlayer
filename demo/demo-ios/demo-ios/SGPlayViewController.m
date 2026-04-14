@@ -1,5 +1,5 @@
 //
-//  SGPlayViewController.m
+//  YSVLCPlayViewController.m
 //  demo-ios
 //
 //  Created by Single on 2017/3/15.
@@ -11,7 +11,7 @@
 @interface SGPlayViewController ()
 
 @property (nonatomic, assign) BOOL seeking;
-@property (nonatomic, strong) SGPlayer *player;
+@property (nonatomic, strong) YSVLCPlayer *player;
 
 @property (weak, nonatomic) IBOutlet UILabel *stateLabel;
 @property (weak, nonatomic) IBOutlet UILabel *durationLabel;
@@ -25,8 +25,8 @@
 - (instancetype)init
 {
     if (self = [super init]) {
-        self.player = [[SGPlayer alloc] init];
-        [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(infoChanged:) name:SGPlayerDidChangeInfosNotification object:self.player];
+        self.player = [[YSVLCPlayer alloc] init];
+        [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(infoChanged:) name:YSVLCPlayerDidChangeInfosNotification object:self.player];
     }
     return self;
 }
@@ -46,26 +46,26 @@
     [self.player play];
 }
 
-#pragma mark - SGPlayer Notifications
+#pragma mark - YSVLCPlayer Notifications
 
 - (void)infoChanged:(NSNotification *)notification
 {
-    SGTimeInfo time = [SGPlayer timeInfoFromUserInfo:notification.userInfo];
-    SGStateInfo state = [SGPlayer stateInfoFromUserInfo:notification.userInfo];
-    SGInfoAction action = [SGPlayer infoActionFromUserInfo:notification.userInfo];
-    if (action & SGInfoActionTime) {
-        if (action & SGInfoActionTimePlayback && !(state.playback & SGPlaybackStateSeeking) && !self.seeking && !self.progressSilder.isTracking) {
+    YSVLCTimeInfo time = [YSVLCPlayer timeInfoFromUserInfo:notification.userInfo];
+    YSVLCStateInfo state = [YSVLCPlayer stateInfoFromUserInfo:notification.userInfo];
+    YSVLCInfoAction action = [YSVLCPlayer infoActionFromUserInfo:notification.userInfo];
+    if (action & YSVLCInfoActionTime) {
+        if (action & YSVLCInfoActionTimePlayback && !(state.playback & YSVLCPlaybackStateSeeking) && !self.seeking && !self.progressSilder.isTracking) {
             self.progressSilder.value = CMTimeGetSeconds(time.playback) / CMTimeGetSeconds(time.duration);
             self.currentTimeLabel.text = [self timeStringFromSeconds:CMTimeGetSeconds(time.playback)];
         }
-        if (action & SGInfoActionTimeDuration) {
+        if (action & YSVLCInfoActionTimeDuration) {
             self.durationLabel.text = [self timeStringFromSeconds:CMTimeGetSeconds(time.duration)];
         }
     }
-    if (action & SGInfoActionState) {
-        if (state.playback & SGPlaybackStateFinished) {
+    if (action & YSVLCInfoActionState) {
+        if (state.playback & YSVLCPlaybackStateFinished) {
             self.stateLabel.text = @"Finished";
-        } else if (state.playback & SGPlaybackStatePlaying) {
+        } else if (state.playback & YSVLCPlaybackStatePlaying) {
             self.stateLabel.text = @"Playing";
         } else {
             self.stateLabel.text = @"Paused";

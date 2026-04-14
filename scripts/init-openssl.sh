@@ -42,7 +42,7 @@ function pull_fork() {
     echo "== pull openssl fork $1 =="
     sh scripts/pull-repo-ref.sh $IJK_OPENSSL_FORK build/source/$FF_PLATFORM/openssl-$1 ${IJK_OPENSSL_LOCAL_REPO}
     cd build/source/$FF_PLATFORM/openssl-$1
-    git checkout ${IJK_OPENSSL_COMMIT} -B SGPlayer
+    git checkout ${IJK_OPENSSL_COMMIT} -B YSVLCPlayer
     cd -
 }
 

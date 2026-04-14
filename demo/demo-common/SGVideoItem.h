@@ -6,13 +6,13 @@
 //  Copyright © 2017年 single. All rights reserved.
 //
 
-#import <SGPlayer/SGPlayer.h>
+#import <YSVLCPlayer/YSVLCPlayer.h>
 
 @interface SGVideoItem : NSObject
 
 @property (nonatomic, copy) NSString *name;
-@property (nonatomic, copy) SGAsset *asset;
-@property (nonatomic) SGDisplayMode displayMode;
+@property (nonatomic, copy) YSVLCAsset *asset;
+@property (nonatomic) YSVLCDisplayMode displayMode;
 
 + (NSArray<SGVideoItem *> *)videoItems;
 

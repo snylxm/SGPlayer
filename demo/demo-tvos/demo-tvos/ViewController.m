@@ -37,7 +37,7 @@
     [super viewDidLoad];
     
     NSURL *URL = [[NSBundle mainBundle] URLForResource:@"i-see-fire" withExtension:@"mp4"];
-    SGAsset *asset = [[SGURLAsset alloc] initWithURL:URL];
+    YSVLCAsset *asset = [[SGURLAsset alloc] initWithURL:URL];
     
     self.player.videoRenderer.view = self.view;
     [self.player replaceWithAsset:asset];

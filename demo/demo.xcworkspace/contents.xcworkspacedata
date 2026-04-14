@@ -10,7 +10,4 @@
    <FileRef
       location = "group:demo-tvos/demo-tvos.xcodeproj">
    </FileRef>
-   <FileRef
-      location = "group:../SGPlayer.xcodeproj">
-   </FileRef>
 </Workspace>

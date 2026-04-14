@@ -48,7 +48,7 @@ function pull_fork() {
     echo "== pull ffmpeg fork $1 =="
     sh scripts/pull-repo-ref.sh $IJK_FFMPEG_FORK build/source/$FF_PLATFORM/ffmpeg-$1 ${IJK_FFMPEG_LOCAL_REPO}
     cd build/source/$FF_PLATFORM/ffmpeg-$1
-    git checkout ${IJK_FFMPEG_COMMIT} -B SGPlayer
+    git checkout ${IJK_FFMPEG_COMMIT} -B YSVLCPlayer
     cd -
 }
 

@@ -20,106 +20,106 @@
     {
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"ys";
-        item.asset = [SGAsset assetWithURL:[NSURL URLWithString:@"http://127.0.0.1:9527/ysDocuments/downloadCache/63A8A87F63A58992D1E0D20E8B01DC77/index.m3u8"]];
-        item.displayMode = SGDisplayModePlane;
+        item.asset = [YSVLCAsset assetWithURL:[NSURL URLWithString:@"http://127.0.0.1:9527/ysDocuments/downloadCache/63A8A87F63A58992D1E0D20E8B01DC77/index.m3u8"]];
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
         
     }
     {
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"ani";
-        item.asset = [SGAsset assetWithURL:ani_file];
-        item.displayMode = SGDisplayModePlane;
+        item.asset = [YSVLCAsset assetWithURL:ani_file];
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire";
-        item.asset = [SGAsset assetWithURL:i_see_fire];
-        item.displayMode = SGDisplayModePlane;
+        item.asset = [YSVLCAsset assetWithURL:i_see_fire];
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
-        SGMutableAsset *asset = [[SGMutableAsset alloc] init];
-        SGMutableTrack *track = [asset addTrack:SGMediaTypeVideo];
-        SGSegment *segment = [SGSegment segmentWithURL:i_see_fire index:0];
+        YSVLCMutableAsset *asset = [[YSVLCMutableAsset alloc] init];
+        YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeVideo];
+        YSVLCSegment *segment = [YSVLCSegment segmentWithURL:i_see_fire index:0];
         [track appendSegment:segment];
         
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire, Video Track";
         item.asset = asset;
-        item.displayMode = SGDisplayModePlane;
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
-        SGMutableAsset *asset = [[SGMutableAsset alloc] init];
-        SGMutableTrack *track = [asset addTrack:SGMediaTypeAudio];
-        SGSegment *segment = [SGSegment segmentWithURL:i_see_fire index:1];
+        YSVLCMutableAsset *asset = [[YSVLCMutableAsset alloc] init];
+        YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeAudio];
+        YSVLCSegment *segment = [YSVLCSegment segmentWithURL:i_see_fire index:1];
         [track appendSegment:segment];
         
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire, Audio Track";
         item.asset = asset;
-        item.displayMode = SGDisplayModePlane;
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
         CMTime scale = kCMTimeInvalid;
         CMTimeRange timeRange = CMTimeRangeMake(CMTimeMake(30, 1), CMTimeMake(10, 1));
         
-        SGMutableAsset *asset = [[SGMutableAsset alloc] init];
+        YSVLCMutableAsset *asset = [[YSVLCMutableAsset alloc] init];
         {
-            SGMutableTrack *track = [asset addTrack:SGMediaTypeAudio];
-            SGSegment *segment = [SGSegment segmentWithURL:i_see_fire index:1 timeRange:timeRange scale:scale];
+            YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeAudio];
+            YSVLCSegment *segment = [YSVLCSegment segmentWithURL:i_see_fire index:1 timeRange:timeRange scale:scale];
             [track appendSegment:segment];
         }
         {
-            SGMutableTrack *track = [asset addTrack:SGMediaTypeVideo];
-            SGSegment *segment = [SGSegment segmentWithURL:i_see_fire index:0 timeRange:timeRange scale:scale];
+            YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeVideo];
+            YSVLCSegment *segment = [YSVLCSegment segmentWithURL:i_see_fire index:0 timeRange:timeRange scale:scale];
             [track appendSegment:segment];
         }
         
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire, Range: 30s-40s";
         item.asset = asset;
-        item.displayMode = SGDisplayModePlane;
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
         CMTime scale = CMTimeMake(1, 2);
         CMTimeRange timeRange = CMTimeRangeMake(CMTimeMake(30, 1), CMTimeMake(20, 1));
         
-        SGMutableAsset *asset = [[SGMutableAsset alloc] init];
+        YSVLCMutableAsset *asset = [[YSVLCMutableAsset alloc] init];
         {
-            SGMutableTrack *track = [asset addTrack:SGMediaTypeAudio];
-            SGSegment *segment = [SGSegment segmentWithURL:i_see_fire index:1 timeRange:timeRange scale:scale];
+            YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeAudio];
+            YSVLCSegment *segment = [YSVLCSegment segmentWithURL:i_see_fire index:1 timeRange:timeRange scale:scale];
             [track appendSegment:segment];
         }
         {
-            SGMutableTrack *track = [asset addTrack:SGMediaTypeVideo];
-            SGSegment *segment = [SGSegment segmentWithURL:i_see_fire index:0 timeRange:timeRange scale:scale];
+            YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeVideo];
+            YSVLCSegment *segment = [YSVLCSegment segmentWithURL:i_see_fire index:0 timeRange:timeRange scale:scale];
             [track appendSegment:segment];
         }
         
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire, Range: 30s-50s, Scale: 0.5";
         item.asset = asset;
-        item.displayMode = SGDisplayModePlane;
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
-        SGMutableAsset *asset = [[SGMutableAsset alloc] init];
+        YSVLCMutableAsset *asset = [[YSVLCMutableAsset alloc] init];
         {
-            SGMutableTrack *track = [asset addTrack:SGMediaTypeAudio];
-            SGSegment *segment1 = [SGURLSegment segmentWithURL:i_see_fire index:1];
-            SGSegment *segment2 = [SGURLSegment segmentWithURL:google_help_vr index:1];
+            YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeAudio];
+            YSVLCSegment *segment1 = [YSVLCURLSegment segmentWithURL:i_see_fire index:1];
+            YSVLCSegment *segment2 = [YSVLCURLSegment segmentWithURL:google_help_vr index:1];
             [track appendSegment:segment1];
             [track appendSegment:segment2];
         }
         {
-            SGMutableTrack *track = [asset addTrack:SGMediaTypeVideo];
-            SGSegment *segment1 = [SGURLSegment segmentWithURL:i_see_fire index:0];
-            SGSegment *segment2 = [SGURLSegment segmentWithURL:google_help_vr index:0];
+            YSVLCMutableTrack *track = [asset addTrack:YSVLCMediaTypeVideo];
+            YSVLCSegment *segment1 = [YSVLCURLSegment segmentWithURL:i_see_fire index:0];
+            YSVLCSegment *segment2 = [YSVLCURLSegment segmentWithURL:google_help_vr index:0];
             [track appendSegment:segment1];
             [track appendSegment:segment2];
         }
@@ -127,14 +127,14 @@
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire + Google Help";
         item.asset = asset;
-        item.displayMode = SGDisplayModePlane;
+        item.displayMode = YSVLCDisplayModePlane;
         [items addObject:item];
     }
     {
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"Google Help VR";
-        item.asset = [SGAsset assetWithURL:google_help_vr];
-        item.displayMode = SGDisplayModeVR;
+        item.asset = [YSVLCAsset assetWithURL:google_help_vr];
+        item.displayMode = YSVLCDisplayModeVR;
         [items addObject:item];
     }
     return items;

@@ -7,9 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5F66A3D12F8E0FB900B19F7F /* SGPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F66A3CB2F8E0FB000B19F7F /* SGPlayer.framework */; };
-		5F66A3D22F8E0FB900B19F7F /* SGPlayer.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5F66A3CB2F8E0FB000B19F7F /* SGPlayer.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5F66A3D52F8E104300B19F7F /* ani.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 5F66A3D42F8E104300B19F7F /* ani.mp4 */; };
+		5F66A3F72F8E141600B19F7F /* YSVLCPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F66A3EF2F8E140100B19F7F /* YSVLCPlayer.framework */; };
+		5F66A3F82F8E141600B19F7F /* YSVLCPlayer.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5F66A3EF2F8E140100B19F7F /* YSVLCPlayer.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		9C02F6521E79293A00932489 /* SGPlayViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9C02F6501E79293A00932489 /* SGPlayViewController.xib */; };
 		9C03E5F3212E732B001F0E1B /* SGPlayViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9C03E5F2212E732B001F0E1B /* SGPlayViewController.m */; };
 		9C36DD461E79538500959FDA /* google-help-vr.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 9C36DD441E79538500959FDA /* google-help-vr.mp4 */; };
@@ -30,54 +30,33 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		5F66A3C52F8E0FB000B19F7F /* PBXContainerItemProxy */ = {
+		5F66A3EE2F8E140100B19F7F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */;
+			containerPortal = 5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 9CEFA6D61E7122BF00835CAB;
+			remoteInfo = "YSVLCPlayer iOS";
+		};
+		5F66A3F02F8E140100B19F7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 9C8638A521904A0900D730EC;
+			remoteInfo = "YSVLCPlayer macOS";
+		};
+		5F66A3F22F8E140100B19F7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 9CD79FA62190068E00E39A7D;
+			remoteInfo = "YSVLCPlayer tvOS";
+		};
+		5F66A3F42F8E140E00B19F7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */;
 			proxyType = 1;
 			remoteGlobalIDString = 9CEFA6D51E7122BF00835CAB;
-			remoteInfo = "SGPlayer iOS";
-		};
-		5F66A3CA2F8E0FB000B19F7F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 9CEFA6D61E7122BF00835CAB;
-			remoteInfo = "SGPlayer iOS";
-		};
-		5F66A3CC2F8E0FB000B19F7F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 9C8638A521904A0900D730EC;
-			remoteInfo = "SGPlayer macOS";
-		};
-		5F66A3CE2F8E0FB000B19F7F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 9CD79FA62190068E00E39A7D;
-			remoteInfo = "SGPlayer tvOS";
-		};
-		5F66A3DE2F8E10D000B19F7F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3BF2F8E0FA300B19F7F /* SGPlayer.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 9CEFA6D61E7122BF00835CAB;
-			remoteInfo = "SGPlayer iOS";
-		};
-		5F66A3E02F8E10D000B19F7F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3BF2F8E0FA300B19F7F /* SGPlayer.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 9C8638A521904A0900D730EC;
-			remoteInfo = "SGPlayer macOS";
-		};
-		5F66A3E22F8E10D000B19F7F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5F66A3BF2F8E0FA300B19F7F /* SGPlayer.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = 9CD79FA62190068E00E39A7D;
-			remoteInfo = "SGPlayer tvOS";
+			remoteInfo = "YSVLCPlayer iOS";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -88,7 +67,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				5F66A3D22F8E0FB900B19F7F /* SGPlayer.framework in Embed Frameworks */,
+				5F66A3F82F8E141600B19F7F /* YSVLCPlayer.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -96,9 +75,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		5F66A3BF2F8E0FA300B19F7F /* SGPlayer.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SGPlayer.xcodeproj; path = ../../SGPlayer.xcodeproj; sourceTree = "<group>"; };
-		5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = SGPlayer.xcodeproj; path = /Users/songnaiyin/Desktop/qwer/SGPlayer/SGPlayer.xcodeproj; sourceTree = "<absolute>"; };
 		5F66A3D42F8E104300B19F7F /* ani.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = ani.mp4; sourceTree = "<group>"; };
+		5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = YSVLCPlayer.xcodeproj; path = ../../YSVLCPlayer.xcodeproj; sourceTree = SOURCE_ROOT; };
 		9C02F64E1E79293A00932489 /* SGPlayViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SGPlayViewController.h; sourceTree = "<group>"; };
 		9C02F6501E79293A00932489 /* SGPlayViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SGPlayViewController.xib; sourceTree = "<group>"; };
 		9C03E5F2212E732B001F0E1B /* SGPlayViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SGPlayViewController.m; sourceTree = "<group>"; };
@@ -145,8 +123,8 @@
 				9CD90234230BDF2C00A358AA /* AudioToolbox.framework in Frameworks */,
 				9CD90233230BDF2200A358AA /* VideoToolbox.framework in Frameworks */,
 				9C886BBA1E78F13E00F2CFD1 /* libiconv.tbd in Frameworks */,
-				5F66A3D12F8E0FB900B19F7F /* SGPlayer.framework in Frameworks */,
 				9C886BBE1E78F14700F2CFD1 /* libbz2.tbd in Frameworks */,
+				5F66A3F72F8E141600B19F7F /* YSVLCPlayer.framework in Frameworks */,
 				9C886BBC1E78F14300F2CFD1 /* libz.tbd in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -154,22 +132,12 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		5F66A3C32F8E0FB000B19F7F /* Products */ = {
+		5F66A3E92F8E140100B19F7F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5F66A3CB2F8E0FB000B19F7F /* SGPlayer.framework */,
-				5F66A3CD2F8E0FB000B19F7F /* SGPlayer.framework */,
-				5F66A3CF2F8E0FB000B19F7F /* SGPlayer.framework */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		5F66A3D72F8E10D000B19F7F /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				5F66A3DF2F8E10D000B19F7F /* SGPlayer.framework */,
-				5F66A3E12F8E10D000B19F7F /* SGPlayer.framework */,
-				5F66A3E32F8E10D000B19F7F /* SGPlayer.framework */,
+				5F66A3EF2F8E140100B19F7F /* YSVLCPlayer.framework */,
+				5F66A3F12F8E140100B19F7F /* YSVLCPlayer.framework */,
+				5F66A3F32F8E140100B19F7F /* YSVLCPlayer.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -187,12 +155,11 @@
 		9C886B8A1E78EC9F00F2CFD1 = {
 			isa = PBXGroup;
 			children = (
-				5F66A3BF2F8E0FA300B19F7F /* SGPlayer.xcodeproj */,
+				5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */,
 				9C49E5F02304F77B00C5FB1F /* demo-common */,
 				9C886B951E78EC9F00F2CFD1 /* demo-ios */,
 				9C886B941E78EC9F00F2CFD1 /* Products */,
 				9C886BAE1E78ECE500F2CFD1 /* Frameworks */,
-				5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */,
 			);
 			sourceTree = "<group>";
 		};
@@ -274,7 +241,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				5F66A3C62F8E0FB000B19F7F /* PBXTargetDependency */,
+				5F66A3F52F8E140E00B19F7F /* PBXTargetDependency */,
 			);
 			name = "demo-ios";
 			productName = "demo-ios";
@@ -315,12 +282,8 @@
 			projectDirPath = "";
 			projectReferences = (
 				{
-					ProductGroup = 5F66A3C32F8E0FB000B19F7F /* Products */;
-					ProjectRef = 5F66A3C22F8E0FB000B19F7F /* SGPlayer.xcodeproj */;
-				},
-				{
-					ProductGroup = 5F66A3D72F8E10D000B19F7F /* Products */;
-					ProjectRef = 5F66A3BF2F8E0FA300B19F7F /* SGPlayer.xcodeproj */;
+					ProductGroup = 5F66A3E92F8E140100B19F7F /* Products */;
+					ProjectRef = 5F66A3E62F8E140100B19F7F /* YSVLCPlayer.xcodeproj */;
 				},
 			);
 			projectRoot = "";
@@ -331,46 +294,25 @@
 /* End PBXProject section */
 
 /* Begin PBXReferenceProxy section */
-		5F66A3CB2F8E0FB000B19F7F /* SGPlayer.framework */ = {
+		5F66A3EF2F8E140100B19F7F /* YSVLCPlayer.framework */ = {
 			isa = PBXReferenceProxy;
 			fileType = wrapper.framework;
-			path = SGPlayer.framework;
-			remoteRef = 5F66A3CA2F8E0FB000B19F7F /* PBXContainerItemProxy */;
+			path = YSVLCPlayer.framework;
+			remoteRef = 5F66A3EE2F8E140100B19F7F /* PBXContainerItemProxy */;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
-		5F66A3CD2F8E0FB000B19F7F /* SGPlayer.framework */ = {
+		5F66A3F12F8E140100B19F7F /* YSVLCPlayer.framework */ = {
 			isa = PBXReferenceProxy;
 			fileType = wrapper.framework;
-			path = SGPlayer.framework;
-			remoteRef = 5F66A3CC2F8E0FB000B19F7F /* PBXContainerItemProxy */;
+			path = YSVLCPlayer.framework;
+			remoteRef = 5F66A3F02F8E140100B19F7F /* PBXContainerItemProxy */;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
-		5F66A3CF2F8E0FB000B19F7F /* SGPlayer.framework */ = {
+		5F66A3F32F8E140100B19F7F /* YSVLCPlayer.framework */ = {
 			isa = PBXReferenceProxy;
 			fileType = wrapper.framework;
-			path = SGPlayer.framework;
-			remoteRef = 5F66A3CE2F8E0FB000B19F7F /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		5F66A3DF2F8E10D000B19F7F /* SGPlayer.framework */ = {
-			isa = PBXReferenceProxy;
-			fileType = wrapper.framework;
-			path = SGPlayer.framework;
-			remoteRef = 5F66A3DE2F8E10D000B19F7F /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		5F66A3E12F8E10D000B19F7F /* SGPlayer.framework */ = {
-			isa = PBXReferenceProxy;
-			fileType = wrapper.framework;
-			path = SGPlayer.framework;
-			remoteRef = 5F66A3E02F8E10D000B19F7F /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		5F66A3E32F8E10D000B19F7F /* SGPlayer.framework */ = {
-			isa = PBXReferenceProxy;
-			fileType = wrapper.framework;
-			path = SGPlayer.framework;
-			remoteRef = 5F66A3E22F8E10D000B19F7F /* PBXContainerItemProxy */;
+			path = YSVLCPlayer.framework;
+			remoteRef = 5F66A3F22F8E140100B19F7F /* PBXContainerItemProxy */;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
 /* End PBXReferenceProxy section */
@@ -408,10 +350,10 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		5F66A3C62F8E0FB000B19F7F /* PBXTargetDependency */ = {
+		5F66A3F52F8E140E00B19F7F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			name = "SGPlayer iOS";
-			targetProxy = 5F66A3C52F8E0FB000B19F7F /* PBXContainerItemProxy */;
+			name = "YSVLCPlayer iOS";
+			targetProxy = 5F66A3F42F8E140E00B19F7F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
