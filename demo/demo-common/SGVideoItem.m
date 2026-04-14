@@ -14,8 +14,24 @@
 {
     NSURL *i_see_fire = [[NSBundle mainBundle] URLForResource:@"i-see-fire" withExtension:@"mp4"];
     NSURL *google_help_vr = [[NSBundle mainBundle] URLForResource:@"google-help-vr" withExtension:@"mp4"];
-    
+    NSURL *ani_file = [[NSBundle mainBundle] URLForResource:@"ani" withExtension:@"mp4"];
+
     NSMutableArray *items = [NSMutableArray array];
+    {
+        SGVideoItem *item = [[SGVideoItem alloc] init];
+        item.name = @"ys";
+        item.asset = [SGAsset assetWithURL:[NSURL URLWithString:@"http://127.0.0.1:9527/ysDocuments/downloadCache/63A8A87F63A58992D1E0D20E8B01DC77/index.m3u8"]];
+        item.displayMode = SGDisplayModePlane;
+        [items addObject:item];
+        
+    }
+    {
+        SGVideoItem *item = [[SGVideoItem alloc] init];
+        item.name = @"ani";
+        item.asset = [SGAsset assetWithURL:ani_file];
+        item.displayMode = SGDisplayModePlane;
+        [items addObject:item];
+    }
     {
         SGVideoItem *item = [[SGVideoItem alloc] init];
         item.name = @"I See Fire";

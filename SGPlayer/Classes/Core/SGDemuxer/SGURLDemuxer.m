@@ -155,6 +155,9 @@
                 } else {
                     self->_basetime = CMTimeMake(pkt.core->pts * stream->time_base.num, stream->time_base.den);
                 }
+                if (CMTimeCompare(self->_basetime, kCMTimeZero) < 0) {
+                    self->_basetime = kCMTimeZero;
+                }
             }
             CMTime start = self->_basetime;
             if (CMTIME_IS_NUMERIC(self->_seektime)) {

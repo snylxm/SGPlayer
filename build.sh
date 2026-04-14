@@ -9,8 +9,8 @@ FFMPEG_VERSION=7.0.1
 OPENSSL_VERSION=OpenSSL_1_1_1w
 
 if [ "$ACTION" = "build" ]; then
-    sh scripts/init-openssl.sh $PLATFORM $OPENSSL_VERSION
-    sh scripts/init-ffmpeg.sh  $PLATFORM $FFMPEG_VERSION
+    # sh scripts/init-openssl.sh $PLATFORM $OPENSSL_VERSION
+    # sh scripts/init-ffmpeg.sh  $PLATFORM $FFMPEG_VERSION
     sh scripts/compile-openssl.sh $PLATFORM "build"
     sh scripts/compile-ffmpeg.sh $PLATFORM "build"
 elif [ "$ACTION" = "clean" ]; then
