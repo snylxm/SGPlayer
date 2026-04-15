@@ -313,8 +313,16 @@ YSVLCSet1Map(void, setDecoderOptions, YSVLCDecoderOptions *, self->_frameOutput)
                     action |= YSVLCTrackSelectionActionTracks;
                     action |= YSVLCTrackSelectionActionWeights;
                     self->_audioSelection = [[YSVLCTrackSelection alloc] init];
-                    self->_audioSelection.tracks = @[audio.firstObject];
-                    self->_audioSelection.weights = @[@(1.0)];
+                    self->_audioSelection.tracks = audio;
+                    NSMutableArray<NSNumber *> *weights = [NSMutableArray array];
+                    for (int i = 0; i < audio.count; i++) {
+                        if (i == 0) {
+                            [weights addObject:@(1.0)];
+                        } else {
+                            [weights addObject:@(0)];
+                        }
+                    }
+                    self->_audioSelection.weights = weights;
                     self->_audioProcessor = [[self->_processorOptions.audioClass alloc] init];
                     [self->_audioProcessor setSelection:self->_audioSelection action:action];
                 }

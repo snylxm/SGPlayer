@@ -287,16 +287,16 @@ YSVLCSet11Map(void, setDemuxerOptions, setOptions, YSVLCDemuxerOptions *, self->
                 int nb_a = 0, nb_v = 0;
                 NSMutableArray *tracks = [NSMutableArray array];
                 for (YSVLCTrack *obj in packetOutput.tracks) {
-                    if (obj.type == YSVLCMediaTypeAudio && nb_a == 0) {
+                    if (obj.type == YSVLCMediaTypeAudio ) {
                         [tracks addObject:obj];
                         nb_a += 1;
                     } else if (obj.type == YSVLCMediaTypeVideo && nb_v == 0) {
                         [tracks addObject:obj];
                         nb_v += 1;
                     }
-                    if (nb_a && nb_v) {
-                        break;
-                    }
+//                    if (nb_a && nb_v) {
+//                        break;
+//                    }
                 }
                 self->_selectedTracks = [tracks copy];
                 if (nb_a) {
